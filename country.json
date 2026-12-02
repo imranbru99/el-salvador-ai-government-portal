@@ -1,0 +1,942 @@
+{
+  "name": "El Salvador",
+  "slug": "el-salvador",
+  "iso2": "SV",
+  "accent": "#0F47AF",
+  "capital": "San Salvador",
+  "officialName": "República de El Salvador",
+  "tagline": "San Salvador and the departments, through President Bukele's cabinet.",
+  "population": "About 6.3 million",
+  "departmentsOnline": 16,
+  "languages": [
+    "Spanish"
+  ],
+  "heroVariant": "classic",
+  "valueProps": [
+    "Bukele's cabinet, including local development and territorial development.",
+    "Department, municipality and district after the 2023 reform.",
+    "The DUI, the health ministry and the education ministry stay separate."
+  ],
+  "priorityServices": [
+    "interior",
+    "relaciones-exteriores",
+    "seguridad",
+    "hacienda",
+    "economia",
+    "educacion"
+  ],
+  "nationalFocus": "Keep security files with justice and public security, schools with education, and clinics with health.",
+  "geo": {
+    "levels": [
+      "Departamento",
+      "Municipio",
+      "Distrito"
+    ],
+    "regions": [
+      {
+        "name": "San Salvador",
+        "districts": [
+          {
+            "name": "San Salvador Centro",
+            "areas": [
+              "San Salvador",
+              "Mejicanos"
+            ]
+          },
+          {
+            "name": "San Salvador Este",
+            "areas": [
+              "Soyapango",
+              "Ilopango"
+            ]
+          },
+          {
+            "name": "San Salvador Oeste",
+            "areas": [
+              "Santa Tecla",
+              "Apopa"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Santa Ana",
+        "districts": [
+          {
+            "name": "Santa Ana Centro",
+            "areas": [
+              "Santa Ana"
+            ]
+          },
+          {
+            "name": "Santa Ana Norte",
+            "areas": [
+              "Metapán",
+              "Texistepeque"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "San Miguel",
+        "districts": [
+          {
+            "name": "San Miguel Centro",
+            "areas": [
+              "San Miguel"
+            ]
+          },
+          {
+            "name": "San Miguel Norte",
+            "areas": [
+              "Ciudad Barrios",
+              "Chapeltique"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "La Libertad",
+        "districts": [
+          {
+            "name": "La Libertad Este",
+            "areas": [
+              "Antiguo Cuscatlán",
+              "Santa Tecla"
+            ]
+          },
+          {
+            "name": "La Libertad Costa",
+            "areas": [
+              "La Libertad",
+              "Tamanique"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Usulután",
+        "districts": [
+          {
+            "name": "Usulután Este",
+            "areas": [
+              "Usulután",
+              "Jucuarán"
+            ]
+          },
+          {
+            "name": "Usulután Norte",
+            "areas": [
+              "Berlín",
+              "Alegría"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "La Unión",
+        "districts": [
+          {
+            "name": "La Unión Norte",
+            "areas": [
+              "Santa Rosa de Lima",
+              "Pasaquina"
+            ]
+          },
+          {
+            "name": "La Unión Sur",
+            "areas": [
+              "La Unión",
+              "Conchagua"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "quality": {
+    "unique": true,
+    "featuresComplete": true,
+    "readmeContact": true,
+    "version": 2
+  },
+  "governmentForm": "Presidential republic. The president is both head of state and head of government and appoints the cabinet.",
+  "executive": "President Nayib Bukele is head of state and head of government. Verified 2 December 2026 against the English Wikipedia list of current heads of state and government (last edited 30 November 2026) and the cabinet page cited below.",
+  "repoDescription": "El Salvador services for President Nayib Bukele: Salud, Educación, Justicia y Seguridad Pública, and Hacienda, across the 14 departments and the 44 municipalities.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Cabinet_of_Nayib_Bukele",
+    "https://www.presidencia.gob.sv/"
+  ],
+  "ministries": [
+    {
+      "slug": "interior",
+      "name": "Ministerio de Gobernación y Desarrollo Territorial (Interior and Territorial Development)",
+      "description": "Ministerio de Gobernación y Desarrollo Territorial (Interior and Territorial Development) is the desk residents of República de El Salvador use for Registro del estado familiar, Distrito territorial, and Autorización municipal. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Home",
+      "services": [
+        {
+          "name": "Registro del estado familiar",
+          "description": "Registro del estado familiar is a live service of Ministerio de Gobernación y Desarrollo Territorial (Interior and Territorial Development). The counter in República de El Salvador records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Distrito territorial",
+          "description": "Distrito territorial is a live service of Ministerio de Gobernación y Desarrollo Territorial (Interior and Territorial Development). The counter in República de El Salvador records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Autorización municipal",
+          "description": "Autorización municipal is a live service of Ministerio de Gobernación y Desarrollo Territorial (Interior and Territorial Development). The counter in República de El Salvador records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Registro del estado familiar file was sent back because the name on the form does not match the civil register used by Ministerio de Gobernación y Desarrollo Territorial (Interior and Territorial Development).",
+        "The receipt for Distrito territorial is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Autorización municipal without travelling twice."
+      ],
+      "documentTips": [
+        "For Registro del estado familiar, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Distrito territorial, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Registro del estado familiar",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministerio de Gobernación y Desarrollo Territorial (Interior and Territorial Development). Ask whether Registro del estado familiar is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Registro del estado familiar with the name and date already held for Distrito territorial."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Autorización municipal."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "relaciones-exteriores",
+      "name": "Ministerio de Relaciones Exteriores (Foreign Affairs)",
+      "description": "Ministerio de Relaciones Exteriores (Foreign Affairs) is the desk residents of República de El Salvador use for Pasaporte salvadoreño, Apostilla, and Registro consular. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Globe",
+      "services": [
+        {
+          "name": "Pasaporte salvadoreño",
+          "description": "Pasaporte salvadoreño is a live service of Ministerio de Relaciones Exteriores (Foreign Affairs). The counter in República de El Salvador records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Apostilla",
+          "description": "Apostilla is a live service of Ministerio de Relaciones Exteriores (Foreign Affairs). The counter in República de El Salvador records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Registro consular",
+          "description": "Registro consular is a live service of Ministerio de Relaciones Exteriores (Foreign Affairs). The counter in República de El Salvador records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Pasaporte salvadoreño file was sent back because the name on the form does not match the civil register used by Ministerio de Relaciones Exteriores (Foreign Affairs).",
+        "The receipt for Apostilla is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Registro consular without travelling twice."
+      ],
+      "documentTips": [
+        "For Pasaporte salvadoreño, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Apostilla, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Pasaporte salvadoreño",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministerio de Relaciones Exteriores (Foreign Affairs). Ask whether Pasaporte salvadoreño is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Pasaporte salvadoreño with the name and date already held for Apostilla."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Registro consular."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "seguridad",
+      "name": "Ministerio de Justicia y Seguridad Pública (Justice and Public Security)",
+      "description": "Ministerio de Justicia y Seguridad Pública (Justice and Public Security) is the desk residents of República de El Salvador use for Antecedentes penales, Denuncia ante la PNC, and Certificación de libertad. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Shield",
+      "services": [
+        {
+          "name": "Antecedentes penales",
+          "description": "Antecedentes penales is a live service of Ministerio de Justicia y Seguridad Pública (Justice and Public Security). The counter in República de El Salvador records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Denuncia ante la PNC",
+          "description": "Denuncia ante la PNC is a live service of Ministerio de Justicia y Seguridad Pública (Justice and Public Security). The counter in República de El Salvador records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Certificación de libertad",
+          "description": "Certificación de libertad is a live service of Ministerio de Justicia y Seguridad Pública (Justice and Public Security). The counter in República de El Salvador records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Antecedentes penales file was sent back because the name on the form does not match the civil register used by Ministerio de Justicia y Seguridad Pública (Justice and Public Security).",
+        "The receipt for Denuncia ante la PNC is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Certificación de libertad without travelling twice."
+      ],
+      "documentTips": [
+        "For Antecedentes penales, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Denuncia ante la PNC, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Antecedentes penales",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministerio de Justicia y Seguridad Pública (Justice and Public Security). Ask whether Antecedentes penales is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Antecedentes penales with the name and date already held for Denuncia ante la PNC."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Certificación de libertad."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "hacienda",
+      "name": "Ministerio de Hacienda (Finance)",
+      "description": "Ministerio de Hacienda (Finance) is the desk residents of República de El Salvador use for Declaración de renta, NIT, and Solvencia fiscal. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Banknote",
+      "services": [
+        {
+          "name": "Declaración de renta",
+          "description": "Declaración de renta is a live service of Ministerio de Hacienda (Finance). The counter in República de El Salvador records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "NIT",
+          "description": "NIT is a live service of Ministerio de Hacienda (Finance). The counter in República de El Salvador records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Solvencia fiscal",
+          "description": "Solvencia fiscal is a live service of Ministerio de Hacienda (Finance). The counter in República de El Salvador records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Declaración de renta file was sent back because the name on the form does not match the civil register used by Ministerio de Hacienda (Finance).",
+        "The receipt for NIT is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Solvencia fiscal without travelling twice."
+      ],
+      "documentTips": [
+        "For Declaración de renta, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For NIT, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Declaración de renta",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministerio de Hacienda (Finance). Ask whether Declaración de renta is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Declaración de renta with the name and date already held for NIT."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Solvencia fiscal."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "economia",
+      "name": "Ministerio de Economía (Economy)",
+      "description": "Ministerio de Economía (Economy) is the desk residents of República de El Salvador use for Registro de comercio, Licencia de importación, and MYPE. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Factory",
+      "services": [
+        {
+          "name": "Registro de comercio",
+          "description": "Registro de comercio is a live service of Ministerio de Economía (Economy). The counter in República de El Salvador records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Licencia de importación",
+          "description": "Licencia de importación is a live service of Ministerio de Economía (Economy). The counter in República de El Salvador records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "MYPE",
+          "description": "MYPE is a live service of Ministerio de Economía (Economy). The counter in República de El Salvador records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Registro de comercio file was sent back because the name on the form does not match the civil register used by Ministerio de Economía (Economy).",
+        "The receipt for Licencia de importación is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts MYPE without travelling twice."
+      ],
+      "documentTips": [
+        "For Registro de comercio, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Licencia de importación, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Registro de comercio",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministerio de Economía (Economy). Ask whether Registro de comercio is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Registro de comercio with the name and date already held for Licencia de importación."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about MYPE."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "educacion",
+      "name": "Ministerio de Educación, Ciencia y Tecnología (Education, Science and Technology)",
+      "description": "Ministerio de Educación, Ciencia y Tecnología (Education, Science and Technology) is the desk residents of República de El Salvador use for Matrícula escolar, Título de bachiller, and Beca de educación. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "GraduationCap",
+      "role": "education",
+      "services": [
+        {
+          "name": "Matrícula escolar",
+          "description": "Matrícula escolar is a live service of Ministerio de Educación, Ciencia y Tecnología (Education, Science and Technology). The counter in República de El Salvador records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Título de bachiller",
+          "description": "Título de bachiller is a live service of Ministerio de Educación, Ciencia y Tecnología (Education, Science and Technology). The counter in República de El Salvador records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Beca de educación",
+          "description": "Beca de educación is a live service of Ministerio de Educación, Ciencia y Tecnología (Education, Science and Technology). The counter in República de El Salvador records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Matrícula escolar file was sent back because the name on the form does not match the civil register used by Ministerio de Educación, Ciencia y Tecnología (Education, Science and Technology).",
+        "The receipt for Título de bachiller is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Beca de educación without travelling twice."
+      ],
+      "documentTips": [
+        "For Matrícula escolar, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Título de bachiller, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Matrícula escolar",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministerio de Educación, Ciencia y Tecnología (Education, Science and Technology). Ask whether Matrícula escolar is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Matrícula escolar with the name and date already held for Título de bachiller."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Beca de educación."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "defensa",
+      "name": "Ministerio de la Defensa Nacional (National Defence)",
+      "description": "Ministerio de la Defensa Nacional (National Defence) is the desk residents of República de El Salvador use for Registro militar, Reservista, and Colaboración de la Fuerza Armada. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Shield",
+      "services": [
+        {
+          "name": "Registro militar",
+          "description": "Registro militar is a live service of Ministerio de la Defensa Nacional (National Defence). The counter in República de El Salvador records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Reservista",
+          "description": "Reservista is a live service of Ministerio de la Defensa Nacional (National Defence). The counter in República de El Salvador records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Colaboración de la Fuerza Armada",
+          "description": "Colaboración de la Fuerza Armada is a live service of Ministerio de la Defensa Nacional (National Defence). The counter in República de El Salvador records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Registro militar file was sent back because the name on the form does not match the civil register used by Ministerio de la Defensa Nacional (National Defence).",
+        "The receipt for Reservista is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Colaboración de la Fuerza Armada without travelling twice."
+      ],
+      "documentTips": [
+        "For Registro militar, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Reservista, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Registro militar",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministerio de la Defensa Nacional (National Defence). Ask whether Registro militar is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Registro militar with the name and date already held for Reservista."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Colaboración de la Fuerza Armada."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "trabajo",
+      "name": "Ministerio de Trabajo (Labour)",
+      "description": "Ministerio de Trabajo (Labour) is the desk residents of República de El Salvador use for Contrato de trabajo, Inspección de trabajo, and Prestación del ISSS. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Briefcase",
+      "services": [
+        {
+          "name": "Contrato de trabajo",
+          "description": "Contrato de trabajo is a live service of Ministerio de Trabajo (Labour). The counter in República de El Salvador records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Inspección de trabajo",
+          "description": "Inspección de trabajo is a live service of Ministerio de Trabajo (Labour). The counter in República de El Salvador records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Prestación del ISSS",
+          "description": "Prestación del ISSS is a live service of Ministerio de Trabajo (Labour). The counter in República de El Salvador records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Contrato de trabajo file was sent back because the name on the form does not match the civil register used by Ministerio de Trabajo (Labour).",
+        "The receipt for Inspección de trabajo is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Prestación del ISSS without travelling twice."
+      ],
+      "documentTips": [
+        "For Contrato de trabajo, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Inspección de trabajo, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Contrato de trabajo",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministerio de Trabajo (Labour). Ask whether Contrato de trabajo is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Contrato de trabajo with the name and date already held for Inspección de trabajo."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Prestación del ISSS."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "agricultura",
+      "name": "Ministerio de Agricultura y Ganadería (Agriculture)",
+      "description": "Ministerio de Agricultura y Ganadería (Agriculture) is the desk residents of República de El Salvador use for Carné de productor, Guía de traslado, and Paquete agrícola. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Wheat",
+      "services": [
+        {
+          "name": "Carné de productor",
+          "description": "Carné de productor is a live service of Ministerio de Agricultura y Ganadería (Agriculture). The counter in República de El Salvador records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Guía de traslado",
+          "description": "Guía de traslado is a live service of Ministerio de Agricultura y Ganadería (Agriculture). The counter in República de El Salvador records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Paquete agrícola",
+          "description": "Paquete agrícola is a live service of Ministerio de Agricultura y Ganadería (Agriculture). The counter in República de El Salvador records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Carné de productor file was sent back because the name on the form does not match the civil register used by Ministerio de Agricultura y Ganadería (Agriculture).",
+        "The receipt for Guía de traslado is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Paquete agrícola without travelling twice."
+      ],
+      "documentTips": [
+        "For Carné de productor, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Guía de traslado, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Carné de productor",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministerio de Agricultura y Ganadería (Agriculture). Ask whether Carné de productor is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Carné de productor with the name and date already held for Guía de traslado."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Paquete agrícola."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "salud",
+      "name": "Ministerio de Salud (Health)",
+      "description": "Ministerio de Salud (Health) is the desk residents of República de El Salvador use for Carné de vacunación, Ficha del establecimiento de salud, and Referencia hospitalaria. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "HeartPulse",
+      "role": "health",
+      "services": [
+        {
+          "name": "Carné de vacunación",
+          "description": "Carné de vacunación is a live service of Ministerio de Salud (Health). The counter in República de El Salvador records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Ficha del establecimiento de salud",
+          "description": "Ficha del establecimiento de salud is a live service of Ministerio de Salud (Health). The counter in República de El Salvador records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Referencia hospitalaria",
+          "description": "Referencia hospitalaria is a live service of Ministerio de Salud (Health). The counter in República de El Salvador records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Carné de vacunación file was sent back because the name on the form does not match the civil register used by Ministerio de Salud (Health).",
+        "The receipt for Ficha del establecimiento de salud is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Referencia hospitalaria without travelling twice."
+      ],
+      "documentTips": [
+        "For Carné de vacunación, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Ficha del establecimiento de salud, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Carné de vacunación",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministerio de Salud (Health). Ask whether Carné de vacunación is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Carné de vacunación with the name and date already held for Ficha del establecimiento de salud."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Referencia hospitalaria."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "obras-publicas",
+      "name": "Ministerio de Obras Públicas (Public Works)",
+      "description": "Ministerio de Obras Públicas (Public Works) is the desk residents of República de El Salvador use for Permiso de construcción, Queja vial, and Licencia de conducción. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Building2",
+      "services": [
+        {
+          "name": "Permiso de construcción",
+          "description": "Permiso de construcción is a live service of Ministerio de Obras Públicas (Public Works). The counter in República de El Salvador records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Queja vial",
+          "description": "Queja vial is a live service of Ministerio de Obras Públicas (Public Works). The counter in República de El Salvador records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Licencia de conducción",
+          "description": "Licencia de conducción is a live service of Ministerio de Obras Públicas (Public Works). The counter in República de El Salvador records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Permiso de construcción file was sent back because the name on the form does not match the civil register used by Ministerio de Obras Públicas (Public Works).",
+        "The receipt for Queja vial is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Licencia de conducción without travelling twice."
+      ],
+      "documentTips": [
+        "For Permiso de construcción, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Queja vial, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Permiso de construcción",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministerio de Obras Públicas (Public Works). Ask whether Permiso de construcción is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Permiso de construcción with the name and date already held for Queja vial."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Licencia de conducción."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ambiente",
+      "name": "Ministerio de Medio Ambiente (Environment)",
+      "description": "Ministerio de Medio Ambiente (Environment) is the desk residents of República de El Salvador use for Permiso ambiental, Denuncia ambiental, and Zona de protección. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Trees",
+      "services": [
+        {
+          "name": "Permiso ambiental",
+          "description": "Permiso ambiental is a live service of Ministerio de Medio Ambiente (Environment). The counter in República de El Salvador records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Denuncia ambiental",
+          "description": "Denuncia ambiental is a live service of Ministerio de Medio Ambiente (Environment). The counter in República de El Salvador records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Zona de protección",
+          "description": "Zona de protección is a live service of Ministerio de Medio Ambiente (Environment). The counter in República de El Salvador records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Permiso ambiental file was sent back because the name on the form does not match the civil register used by Ministerio de Medio Ambiente (Environment).",
+        "The receipt for Denuncia ambiental is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Zona de protección without travelling twice."
+      ],
+      "documentTips": [
+        "For Permiso ambiental, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Denuncia ambiental, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Permiso ambiental",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministerio de Medio Ambiente (Environment). Ask whether Permiso ambiental is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Permiso ambiental with the name and date already held for Denuncia ambiental."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Zona de protección."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "turismo",
+      "name": "Ministerio de Turismo (Tourism)",
+      "description": "Ministerio de Turismo (Tourism) is the desk residents of República de El Salvador use for Registro de prestador turístico, Guía de turismo, and Marca país. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Plane",
+      "services": [
+        {
+          "name": "Registro de prestador turístico",
+          "description": "Registro de prestador turístico is a live service of Ministerio de Turismo (Tourism). The counter in República de El Salvador records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Guía de turismo",
+          "description": "Guía de turismo is a live service of Ministerio de Turismo (Tourism). The counter in República de El Salvador records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Marca país",
+          "description": "Marca país is a live service of Ministerio de Turismo (Tourism). The counter in República de El Salvador records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Registro de prestador turístico file was sent back because the name on the form does not match the civil register used by Ministerio de Turismo (Tourism).",
+        "The receipt for Guía de turismo is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Marca país without travelling twice."
+      ],
+      "documentTips": [
+        "For Registro de prestador turístico, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Guía de turismo, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Registro de prestador turístico",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministerio de Turismo (Tourism). Ask whether Registro de prestador turístico is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Registro de prestador turístico with the name and date already held for Guía de turismo."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Marca país."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "cultura",
+      "name": "Ministerio de Cultura (Culture)",
+      "description": "Ministerio de Cultura (Culture) is the desk residents of República de El Salvador use for Registro de artista, Declaratoria de patrimonio, and Casa de la cultura. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "BookOpen",
+      "services": [
+        {
+          "name": "Registro de artista",
+          "description": "Registro de artista is a live service of Ministerio de Cultura (Culture). The counter in República de El Salvador records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Declaratoria de patrimonio",
+          "description": "Declaratoria de patrimonio is a live service of Ministerio de Cultura (Culture). The counter in República de El Salvador records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Casa de la cultura",
+          "description": "Casa de la cultura is a live service of Ministerio de Cultura (Culture). The counter in República de El Salvador records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Registro de artista file was sent back because the name on the form does not match the civil register used by Ministerio de Cultura (Culture).",
+        "The receipt for Declaratoria de patrimonio is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Casa de la cultura without travelling twice."
+      ],
+      "documentTips": [
+        "For Registro de artista, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Declaratoria de patrimonio, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Registro de artista",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministerio de Cultura (Culture). Ask whether Registro de artista is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Registro de artista with the name and date already held for Declaratoria de patrimonio."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Casa de la cultura."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "vivienda",
+      "name": "Ministerio de Vivienda (Housing)",
+      "description": "Ministerio de Vivienda (Housing) is the desk residents of República de El Salvador use for Programa de vivienda, Escrituración, and Mejoramiento de vivienda. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Home",
+      "services": [
+        {
+          "name": "Programa de vivienda",
+          "description": "Programa de vivienda is a live service of Ministerio de Vivienda (Housing). The counter in República de El Salvador records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Escrituración",
+          "description": "Escrituración is a live service of Ministerio de Vivienda (Housing). The counter in República de El Salvador records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Mejoramiento de vivienda",
+          "description": "Mejoramiento de vivienda is a live service of Ministerio de Vivienda (Housing). The counter in República de El Salvador records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Programa de vivienda file was sent back because the name on the form does not match the civil register used by Ministerio de Vivienda (Housing).",
+        "The receipt for Escrituración is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Mejoramiento de vivienda without travelling twice."
+      ],
+      "documentTips": [
+        "For Programa de vivienda, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Escrituración, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Programa de vivienda",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministerio de Vivienda (Housing). Ask whether Programa de vivienda is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Programa de vivienda with the name and date already held for Escrituración."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Mejoramiento de vivienda."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "desarrollo-local",
+      "name": "Ministerio de Desarrollo Local (Local Development)",
+      "description": "Ministerio de Desarrollo Local (Local Development) is the desk residents of República de El Salvador use for Proyecto municipal, Fondo de desarrollo local, and Comité comunitario. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Users",
+      "services": [
+        {
+          "name": "Proyecto municipal",
+          "description": "Proyecto municipal is a live service of Ministerio de Desarrollo Local (Local Development). The counter in República de El Salvador records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Fondo de desarrollo local",
+          "description": "Fondo de desarrollo local is a live service of Ministerio de Desarrollo Local (Local Development). The counter in República de El Salvador records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Comité comunitario",
+          "description": "Comité comunitario is a live service of Ministerio de Desarrollo Local (Local Development). The counter in República de El Salvador records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Proyecto municipal file was sent back because the name on the form does not match the civil register used by Ministerio de Desarrollo Local (Local Development).",
+        "The receipt for Fondo de desarrollo local is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Comité comunitario without travelling twice."
+      ],
+      "documentTips": [
+        "For Proyecto municipal, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Fondo de desarrollo local, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Proyecto municipal",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministerio de Desarrollo Local (Local Development). Ask whether Proyecto municipal is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Proyecto municipal with the name and date already held for Fondo de desarrollo local."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Comité comunitario."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
